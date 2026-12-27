@@ -1,8 +1,0 @@
-__pycache__/
-.venv/
-venv/
-.env
-.DS_Store
-.streamlit/secrets.toml
-models/*.keras
-dataset/
